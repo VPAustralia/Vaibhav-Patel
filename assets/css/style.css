@@ -151,7 +151,14 @@ box-shadow:
 transition:.3s;
 
 }
+.snapshot-card:hover{
 
+transform:translateY(-5px);
+
+box-shadow:
+0 20px 40px rgba(0,0,0,.12);
+
+}
 .snapshot-card h3{
 font-size:14px;
 text-transform:uppercase;
