@@ -858,3 +858,218 @@ display:none;
 }
 
 }
+
+
+/* ==========================
+   PROFESSIONAL JOURNEY
+========================== */
+
+.journey{
+
+padding:120px 0;
+
+background:white;
+
+}
+
+.journey-header{
+
+text-align:center;
+
+margin-bottom:80px;
+
+}
+
+.journey-header h2{
+
+font-size:42px;
+
+margin-bottom:15px;
+
+color:#0F172A;
+
+}
+
+.journey-header p{
+
+font-size:20px;
+
+color:#64748B;
+
+}
+
+.journey-timeline{
+
+display:grid;
+
+grid-template-columns:
+1fr
+120px
+1fr;
+
+gap:30px;
+
+align-items:flex-start;
+
+}
+
+/* LEFT & RIGHT */
+
+.journey-column{
+
+display:flex;
+
+flex-direction:column;
+
+gap:60px;
+
+}
+
+/* CARDS */
+
+.journey-card{
+
+background:#F8FAFC;
+
+padding:30px;
+
+border-radius:20px;
+
+border-left:5px solid #CBD5E1;
+
+transition:.35s;
+
+box-shadow:
+0 10px 30px rgba(15,23,42,.05);
+
+}
+
+.journey-card:hover{
+
+transform:translateY(-6px);
+
+box-shadow:
+0 20px 45px rgba(15,23,42,.10);
+
+}
+
+.current-role{
+
+border-left:5px solid #2563EB;
+
+}
+
+.education-card{
+
+border-left:5px solid #94A3B8;
+
+}
+
+.journey-card h3{
+
+font-size:24px;
+
+margin-bottom:10px;
+
+color:#0F172A;
+
+}
+
+.journey-card p{
+
+margin-bottom:10px;
+
+color:#475569;
+
+}
+
+.journey-card span{
+
+display:block;
+
+margin-bottom:15px;
+
+font-weight:700;
+
+color:#2563EB;
+
+}
+
+.journey-card a{
+
+text-decoration:none;
+
+font-weight:700;
+
+color:#2563EB;
+
+}
+
+/* TIMELINE */
+
+.timeline-center{
+
+display:flex;
+
+flex-direction:column;
+
+align-items:center;
+
+}
+
+.timeline-dot{
+
+width:20px;
+
+height:20px;
+
+border-radius:50%;
+
+background:#2563EB;
+
+}
+
+.timeline-dot.current{
+
+width:24px;
+
+height:24px;
+
+box-shadow:
+0 0 0 8px rgba(37,99,235,.15);
+
+}
+
+.timeline-line{
+
+width:4px;
+
+height:180px;
+
+background:#CBD5E1;
+
+}
+
+/* RESPONSIVE */
+
+@media(max-width:1000px){
+
+.journey-timeline{
+
+grid-template-columns:1fr;
+
+}
+
+.timeline-center{
+
+display:none;
+
+}
+
+.journey-column{
+
+gap:25px;
+
+}
+
+}
