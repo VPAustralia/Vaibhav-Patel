@@ -1399,11 +1399,12 @@ height:400px;
 
 }
 
+
 /* ==========================
-   CONTACT CTA
+   CTA SECTION
 ========================== */
 
-.contact-cta{
+.cta-section{
 
 padding:120px 0;
 
@@ -1411,7 +1412,7 @@ background:#0F172A;
 
 }
 
-.cta-box{
+.cta-content{
 
 max-width:1000px;
 
@@ -1421,19 +1422,21 @@ text-align:center;
 
 }
 
-.cta-box h2{
+.cta-content h2{
 
-font-size:56px;
+font-size:58px;
+
+font-weight:700;
+
+line-height:1.2;
 
 color:white;
 
 margin-bottom:25px;
 
-line-height:1.2;
-
 }
 
-.cta-box p{
+.cta-content p{
 
 font-size:22px;
 
@@ -1459,11 +1462,13 @@ flex-wrap:wrap;
 
 .cta-primary{
 
+display:inline-block;
+
+padding:18px 36px;
+
 background:#2563EB;
 
 color:white;
-
-padding:18px 34px;
 
 border-radius:12px;
 
@@ -1485,17 +1490,19 @@ transform:translateY(-3px);
 
 .cta-secondary{
 
+display:inline-block;
+
+padding:18px 36px;
+
 border:2px solid white;
-
-color:white;
-
-padding:18px 34px;
 
 border-radius:12px;
 
 font-weight:700;
 
 text-decoration:none;
+
+color:white;
 
 transition:.3s;
 
@@ -1511,23 +1518,23 @@ transform:translateY(-3px);
 
 }
 
-/* Mobile */
+/* MOBILE */
 
 @media(max-width:768px){
 
-.contact-cta{
+.cta-section{
 
 padding:80px 0;
 
 }
 
-.cta-box h2{
+.cta-content h2{
 
 font-size:36px;
 
 }
 
-.cta-box p{
+.cta-content p{
 
 font-size:18px;
 
