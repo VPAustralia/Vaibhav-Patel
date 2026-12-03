@@ -694,7 +694,12 @@ display:flex;
 
 gap:25px;
 
+transition:transform .4s ease;
+
+will-change:transform;
+
 }
+
 
 .project-card{
 
