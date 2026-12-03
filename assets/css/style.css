@@ -308,3 +308,95 @@ grid-template-columns:1fr;
 }
 
 }
+
+/* ==========================
+   EXECUTIVE SUMMARY
+========================== */
+
+.executive-summary{
+
+padding:100px 0;
+
+background:#F8FAFC;
+
+}
+
+.summary-wrapper{
+
+max-width:900px;
+
+margin:auto;
+
+text-align:center;
+
+}
+
+.summary-lead{
+
+font-size:44px;
+
+font-weight:700;
+
+line-height:1.4;
+
+color:#0F172A;
+
+margin-bottom:35px;
+
+}
+
+.summary-text{
+
+font-size:20px;
+
+line-height:1.9;
+
+color:#475569;
+
+}
+
+/* Tablet */
+
+@media(max-width:1000px){
+
+.summary-lead{
+
+font-size:36px;
+
+}
+
+.summary-text{
+
+font-size:18px;
+
+}
+
+}
+
+/* Mobile */
+
+@media(max-width:768px){
+
+.executive-summary{
+
+padding:70px 0;
+
+}
+
+.summary-lead{
+
+font-size:30px;
+
+line-height:1.5;
+
+}
+
+.summary-text{
+
+font-size:17px;
+
+line-height:1.8;
+
+}
+
+}
