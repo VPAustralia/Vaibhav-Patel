@@ -789,16 +789,15 @@ font-weight:700;
 .project-nav{
 
 width:55px;
-
 height:55px;
 
 border:none;
 
 border-radius:50%;
 
-background:#2563EB;
+background:#E2E8F0;
 
-color:white;
+color:#475569;
 
 font-size:30px;
 
@@ -808,11 +807,14 @@ transition:.3s;
 
 flex-shrink:0;
 
+
 }
 
 .project-nav:hover{
 
-background:#1D4ED8;
+background:#CBD5E1;
+
+color:#0F172A;
 
 transform:scale(1.05);
 
